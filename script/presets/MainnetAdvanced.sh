@@ -54,7 +54,7 @@ for asset in "${assets[@]}"; do
 done
 
 # Deploy the advanced preset
-scriptName="Advanced.s.sol"
+scriptName="MainnetAdvanced.s.sol"
 if ! forge script script/presets/$scriptName --rpc-url "$DEPLOYMENT_RPC_URL" --broadcast --slow; then
     exit 1
 fi
